@@ -33,7 +33,16 @@ The approved brand kit includes these 13 PNG exports. **The PNG binaries are not
 | brand-board/13_Brand_Board.png | Brand board |
 
 ## Brand colours
-Obsidian `#080808` · Electric lime `#C6FF00` · Off-white `#F4F4F4` · Silver `#A8ADB4`.
+
+| Colour | Hex | CSS token |
+| --- | --- | --- |
+| Obsidian | `#080808` | `--lx-obsidian` |
+| Electric lime | `#C6FF00` | `--lx-lime` |
+| Off-white | `#F4F4F4` | `--lx-white` |
+| Silver | `#A8ADB4` | `--lx-silver` |
+
+Use the corresponding variables from [`brand-tokens.css`](brand-tokens.css) to
+keep product and marketing surfaces consistent.
 
 ## Important
 Derived transparent images are raster exports, not original vector artwork. Never represent them as editable SVG masters. Keep approved source intact.
