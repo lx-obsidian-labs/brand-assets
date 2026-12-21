@@ -1,5 +1,7 @@
 # LX Obsidian Labs — Official Brand Assets
 
+**Documentation:** [Documentation index](docs/DOCS_INDEX.md)
+
 This is the canonical brand repository for LX Obsidian Labs. The approved logo is a geometric white/silver LX mark with an electric-lime accent on black. **Do not redraw or change the approved logo.**
 
 ## Brand standards
